@@ -31,7 +31,7 @@ The app is very simple to use. You can create an account, login, logout, create 
 
 - [Georges Ayeni]("http://github.com/Georges987")
 - [BELLO-YESSOUF Karim]("")
-- [Ted]("")
+- [Ted]("https://github.com/Tednoob17")
 - [Ollaniyi]("")
 
 ## License
